@@ -28,7 +28,7 @@
 ```
 source 'https://github.com/CocoaPods/Specs.git'
 platform :ios, '8.0'
-# use_frameworks! #不用 swift 的项目，注释不用打开。用 OC 和 swift 混编的，结合 Carthage 也不用打开。
+# use_frameworks! #不用 swift 的项目，注释不用打开。
 target 'swift-2048' do # swift-2048 改成自己的 Target 名字，下面照抄。
 #注意 node_modules 的路径，可能不一样。
   pod 'React', :path => '../node_modules/react-native', :subspecs => [
@@ -48,4 +48,7 @@ target 'swift-2048' do # swift-2048 改成自己的 Target 名字，下面照抄
 
 end
 ```
-9. `pod install`
+9. `pod install` 
+ * 如果遇到找不到 `node_modules` 目录，改 `Podfile` 里 `node_modules` 的路径。
+
+10. 
