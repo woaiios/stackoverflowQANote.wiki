@@ -20,6 +20,12 @@
 5. `brew install yarn --without-node`
 6. `yarn add react-native`
 
+此时看见一行警告
+```
+warning " > react-native@0.55.3" has incorrect peer dependency "react@16.3.1".
+```
+`yarn add react@16.3.1`
+
 7. 创建 `.gitignore` 文件
 加入 `node_modules/` 到 `.gitignore` 文件。
 
