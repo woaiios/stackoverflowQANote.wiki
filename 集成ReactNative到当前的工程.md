@@ -1,9 +1,9 @@
-[Ref:](https://facebook.github.io/react-native/docs/integration-with-existing-apps.html)
-[Ref:](https://facebook.github.io/react-native/docs/getting-started.html)
+* [Ref:](https://facebook.github.io/react-native/docs/integration-with-existing-apps.html)
+* [Ref:](https://facebook.github.io/react-native/docs/getting-started.html)
+
 1. `brew install node`
 2. `brew install watchman`
 3. `npm install -g react-native-cli`
-
 4. 在工程根目录创建 `package.json` 文件，内容如下。
 
 ```
