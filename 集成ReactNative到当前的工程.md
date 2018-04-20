@@ -51,4 +51,6 @@ end
 9. `pod install` 
  * 如果遇到找不到 `node_modules` 目录，改 `Podfile` 里 `node_modules` 的路径。
 
-10. 
+10. 编译时遇到了 `Argument list too long` 报错。 修改 `User Header Search Paths` 为 `non-recursive` 解决。
+
+11. 
