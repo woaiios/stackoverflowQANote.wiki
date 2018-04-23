@@ -1,5 +1,6 @@
 [链接](http://www.infoq.com/cn/news/2018/04/CTO-start-up-phase-company)
-公司发展的不同阶段，CTO需要做什么？
+
+# 公司发展的不同阶段，CTO需要做什么？
 
 假设一个公司发展有以下几个阶段：
 
