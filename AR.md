@@ -1,6 +1,11 @@
-company: http://labs.laan.com (price unknow)
+company: 
+http://labs.laan.com (price unknown)
+https://library.vuforia.com (price $99/mo)
 
+Free:
+https://imageai-cn.readthedocs.io (2D)
 
+Paper
 SORT (Simple Online and Real-time Tracker) 
 
 SORT is based on the principle of a Kalman filter, which means that it can accommodate significant perturbations to the cells. 
