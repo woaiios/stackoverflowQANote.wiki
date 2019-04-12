@@ -1,6 +1,10 @@
 company: 
 http://labs.laan.com (price unknown)
 https://library.vuforia.com (price $99/mo)
+http://maxst.com
+
+other:
+https://jelvix.com/blog/5-best-tools-for-ar-development
 
 Free:
 https://imageai-cn.readthedocs.io (2D)
